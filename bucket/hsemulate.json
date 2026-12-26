@@ -1,12 +1,12 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Local emulator for HubSpot custom-coded workflow actions",
   "homepage": "https://github.com/morganzwest/hsemulator",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/morganzwest/hsemulator/releases/download/v0.4.1/hsemulate-0.4.1-windows-x64.zip",
-      "hash": "94280d9463ba5fb13e8fa230c14315874f0068536ee21df362e292f16436bada"
+      "url": "https://github.com/morganzwest/hsemulator/releases/download/v0.4.2/hsemulate-0.4.2-windows-x64.zip",
+      "hash": "7cc57d301c9e2d856895ca1867e9a2d63118dc4cf541cf787a397e4652089ab1"
     }
   },
   "bin": "hsemulate.exe"
